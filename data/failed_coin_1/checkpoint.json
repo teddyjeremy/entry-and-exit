@@ -1,12 +1,13 @@
 {
-  "completed": false,
+  "completed": true,
+  "completed_at": "2026-12-11T15:19:48.214072+00:00",
   "label": "failed_coin_1",
-  "last_collected_at": "2026-11-15T06:44:49.932835+00:00",
-  "last_page_count": 100,
-  "last_signature": "5dfJEBmSXadxmnfZXDdTtSargxvVjXe87yiQ6hKH9VgjdPZgnuwfmuLQTkJB4Fwb7oVWvfBjtv81u2zKFVVMSTto",
+  "last_collected_at": "2026-12-11T15:19:48.214059+00:00",
+  "last_page_count": 38,
+  "last_signature": "2qa17KSSwLkzNnyyE9SEbaMvULwwqKmAf4xnixFyrod8hd4WDkRvkyS8nnH7o85PFrEjsEEuetELASjQskTgYJs5",
   "mint": "AqfhLXnYbDBJAuJiP6zKbgj6dPebnEkdwErraAkWpump",
-  "next_before_signature": "5dfJEBmSXadxmnfZXDdTtSargxvVjXe87yiQ6hKH9VgjdPZgnuwfmuLQTkJB4Fwb7oVWvfBjtv81u2zKFVVMSTto",
-  "pages_collected": 140,
+  "next_before_signature": "2qa17KSSwLkzNnyyE9SEbaMvULwwqKmAf4xnixFyrod8hd4WDkRvkyS8nnH7o85PFrEjsEEuetELASjQskTgYJs5",
+  "pages_collected": 150,
   "started_at": "2026-11-11T08:09:22.121018+00:00",
-  "transactions_collected": 14000
+  "transactions_collected": 14938
 }
