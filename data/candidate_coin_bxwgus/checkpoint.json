@@ -1,12 +1,13 @@
 {
   "address": "BXwgus8w5NPgxxWxTUUHiKUz3Jezn8RB6uqowcJxpump",
-  "completed": false,
+  "completed": true,
+  "completed_at": "2026-12-12T09:44:14.417582+00:00",
   "label": "candidate_coin_bxwgus",
-  "last_collected_at": "2026-12-11T15:20:06.058780+00:00",
-  "last_page_count": 100,
-  "last_signature": "3QBT73Ez5BobugZc1TsUgMAgNHXgr8RxVjTacNEpUPwhENZFLgTm2ASfvCriKEMqwa64WZPM3TxHanXjNpFdUXwP",
-  "next_before_signature": "3QBT73Ez5BobugZc1TsUgMAgNHXgr8RxVjTacNEpUPwhENZFLgTm2ASfvCriKEMqwa64WZPM3TxHanXjNpFdUXwP",
-  "pages_collected": 120,
+  "last_collected_at": "2026-12-12T09:44:14.417574+00:00",
+  "last_page_count": 57,
+  "last_signature": "dnY2L2kzRKqZk51oNeGhvfxAk64Nruy8BntfNmSyWKEcpF81hraYaZmuSBBaUPx9XVrpfLL6waSRzTcceSeS8Li",
+  "next_before_signature": "dnY2L2kzRKqZk51oNeGhvfxAk64Nruy8BntfNmSyWKEcpF81hraYaZmuSBBaUPx9XVrpfLL6waSRzTcceSeS8Li",
+  "pages_collected": 122,
   "started_at": "2026-11-11T08:46:30.986288+00:00",
-  "transactions_collected": 12000
+  "transactions_collected": 12157
 }
