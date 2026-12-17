@@ -3,8 +3,8 @@
   "helius_api": "Enhanced Transactions address history + DAS getAsset",
   "page_limit": 100,
   "pages_per_mint_this_run": 10,
-  "run_finished_at": "2026-12-17T06:03:11.697262+00:00",
-  "run_started_at": "2026-12-17T06:03:04.339337+00:00",
+  "run_finished_at": "2026-12-17T13:21:48.948010+00:00",
+  "run_started_at": "2026-12-17T13:21:42.320263+00:00",
   "targets": [
     {
       "bonding_curve_address": null,
@@ -43,8 +43,8 @@
       "completed": false,
       "label": "positive_coin_cash_tag",
       "mint": "BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
-      "pages_collected": 210,
-      "transactions_collected": 21000
+      "pages_collected": 220,
+      "transactions_collected": 22000
     },
     {
       "bonding_curve_address": "AzoTQt6G3J6J1i1dGXHuAmiVgGN9r58PUmuKbYRAfrhK",
