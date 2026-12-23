@@ -1,12 +1,12 @@
 {
   "completed": false,
   "label": "positive_coin_cash_tag",
-  "last_collected_at": "2026-12-22T23:15:23.866999+00:00",
+  "last_collected_at": "2026-12-23T06:11:54.219218+00:00",
   "last_page_count": 100,
-  "last_signature": "62CVPHwjBT9NoWFVMe27Ss8qCsrfSeVRZFSwdJ1wurDrHm1dZmehE1Jmo7vjXYJNSSGYgqzDBkfMUATvXABEiHmU",
+  "last_signature": "4Ff2Buut9Z2z9Ws891eQTvDbGW9rhaCKnA1bk7PiiQ2nyjAYgFrKPQbC6wux1gt4bqpb6Hgp2M2cTn9hViYvjQwJ",
   "mint": "BoRsyzgtFw56gHqWgqb7wL45bMr9vQMF564j1Gvtcash",
-  "next_before_signature": "62CVPHwjBT9NoWFVMe27Ss8qCsrfSeVRZFSwdJ1wurDrHm1dZmehE1Jmo7vjXYJNSSGYgqzDBkfMUATvXABEiHmU",
-  "pages_collected": 370,
+  "next_before_signature": "4Ff2Buut9Z2z9Ws891eQTvDbGW9rhaCKnA1bk7PiiQ2nyjAYgFrKPQbC6wux1gt4bqpb6Hgp2M2cTn9hViYvjQwJ",
+  "pages_collected": 380,
   "started_at": "2026-11-11T08:40:05.979565+00:00",
-  "transactions_collected": 37000
+  "transactions_collected": 38000
 }
